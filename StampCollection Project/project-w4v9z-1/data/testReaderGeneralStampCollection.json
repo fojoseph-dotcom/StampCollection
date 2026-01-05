@@ -1,0 +1,55 @@
+{
+    "books": [
+        {
+            "bookName": "Blue",
+            "status": "uncompleted",
+            "pages": [
+                {
+                    "stamps": [
+                        {
+                            "scott": 100,
+                            "description": "Nah",
+                            "books": ["Blue"],
+                            "pages": ["1"]
+                        },
+                        {
+                            "scott": 100,
+                            "description": "Nah",
+                            "books": ["Blue"],
+                            "pages": ["1"]
+                        }
+                    ]
+                },
+                {
+                    "stamps": []
+                }
+            ]
+        },
+        {
+            "bookName": "Red",
+            "status": "uncompleted",
+            "pages": [
+                {
+                    "stamps": [
+                        {
+                            "scott": 100,
+                            "description": "Nah",
+                            "books": ["Red"],
+                            "pages": ["1"]
+                        },
+                        {
+                            "scott": 100,
+                            "description": "Nah",
+                            "books": ["Red"],
+                            "pages": ["1"]
+                        }
+                    ]
+                },
+                {
+                    "stamps": []
+                }
+            ]
+        }
+    ],
+    "name": "Collection1"
+}

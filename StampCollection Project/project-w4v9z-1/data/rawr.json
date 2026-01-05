@@ -1,0 +1,57 @@
+{
+    "books": [{
+        "pages": [
+            {
+                "book": "model.StampBook@276cf8ec",
+                "stamps": []
+            },
+            {
+                "book": "model.StampBook@782324b4",
+                "stamps": []
+            },
+            {
+                "book": "model.StampBook@badc3e7",
+                "stamps": []
+            },
+            {
+                "book": "model.StampBook@51363677",
+                "stamps": []
+            },
+            {
+                "book": "model.StampBook@11dd1f25",
+                "stamps": []
+            },
+            {
+                "book": "model.StampBook@70ba8f2e",
+                "stamps": []
+            },
+            {
+                "book": "model.StampBook@15edd825",
+                "stamps": []
+            },
+            {
+                "book": "model.StampBook@7508d161",
+                "stamps": []
+            },
+            {
+                "book": "model.StampBook@c55ccd2",
+                "stamps": []
+            },
+            {
+                "book": "model.StampBook@28b2f189",
+                "stamps": []
+            },
+            {
+                "book": "model.StampBook@53e5284a",
+                "stamps": []
+            },
+            {
+                "book": "model.StampBook@6055788e",
+                "stamps": []
+            }
+        ],
+        "bookName": "12",
+        "status": "uncompleted"
+    }],
+    "name": "unnamed"
+}

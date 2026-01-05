@@ -1,0 +1,8 @@
+{
+    "books": [{
+        "pages": [],
+        "bookName": "Blue",
+        "status": "uncompleted"
+    }],
+    "name": "Collection3"
+}

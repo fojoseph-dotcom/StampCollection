@@ -1,0 +1,221 @@
+{
+    "books": [
+        {
+            "pages": [],
+            "bookName": "Blue",
+            "status": "uncompleted"
+        },
+        {
+            "pages": [
+                {
+                    "book": "model.StampBook@71b1176b",
+                    "stamps": [{
+                        "pages": [],
+                        "books": [],
+                        "description": "nah",
+                        "scott": 100
+                    }]
+                },
+                {
+                    "book": "model.StampBook@6193932a",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@647fd8ce",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@159f197",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@78aab498",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@5dd6264",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@1ffe63b9",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@51e5fc98",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@7c469c48",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@12e61fe6",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@7ee955a8",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@1677d1",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@48fa0f47",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@6ac13091",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@5e316c74",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@6d2a209c",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@75329a49",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@161479c6",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@4313f5bc",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@7f010382",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@1e802ef9",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@2b6faea6",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@778d1062",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@670002",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@1f0f1111",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@49c386c8",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@56528192",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@6e0dec4a",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@96def03",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@5ccddd20",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@1ed1993a",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@1f3f4916",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@794cb805",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@4b5a5ed1",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@59d016c9",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@3cc2931c",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@20d28811",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@3967e60c",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@60d8c9b7",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@48aaecc3",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@7c0c77c7",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@7adda9cc",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@5cee5251",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@433d61fb",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@5c909414",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@4b14c583",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@65466a6a",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@4ddced80",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@1534f01b",
+                    "stamps": []
+                },
+                {
+                    "book": "model.StampBook@78e117e3",
+                    "stamps": []
+                }
+            ],
+            "bookName": "Red",
+            "status": "uncompleted"
+        }
+    ],
+    "name": "Collection1"
+}
